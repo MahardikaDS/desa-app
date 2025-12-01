@@ -6,22 +6,28 @@ import "./globals.css";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap", // Tambahkan ini untuk kinerja font
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  display: "swap", // Tambahkan ini untuk kinerja font
 });
 
 const parkinsans = Parkinsans({
   variable: "--font-parkinsans",
   subsets: ["latin"],
+  display: "swap", // Tambahkan ini untuk kinerja font
 });
 
 export const metadata: Metadata = {
-  title: "Codeguide Starter Fullstack",
+  title: "Desa Longkek.id - Website Resmi Desa Longkek",
   description:
-    "A modern Next.js starter with TypeScript, TailwindCSS, shadcn/ui, Better Auth, and Drizzle ORM",
+    "Platform digital untuk warga Desa Longkek, Kecamatan Galis, Kabupaten Bangkalan. Terhubung, transparan, dan maju bersama.",
+  other: {
+    'theme-color': '#10b981', // Tambahkan warna tema
+  }
 };
 
 export default function RootLayout({
@@ -33,6 +39,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${parkinsans.variable} antialiased`}
+        suppressHydrationWarning
       >
         <ThemeProvider
           attribute="class"
